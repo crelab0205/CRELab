@@ -1,10 +1,23 @@
 ## Principal Investigator
-**Dr. Bryan Lee (丞釩 李)**  
-Associate Professor, Taipei Medical University  
-Principal Investigator  
-Cellular Remodeling and Epigenetics Laboratory (CRE Lab)
 
-Dr. Lee’s research focuses on prostate cancer biology, with an emphasis on
-cellular remodeling and epigenetic regulation underlying therapy resistance.
-His laboratory employs organoid-based cancer models and lipid metabolism
-analyses to investigate disease progression and treatment response.
+**Dr. Cheng-Fan “Bryan” Lee (李丞釩)**  
+Assistant Professor  
+Department of Biochemistry and Molecular Biology  
+Taipei Medical University  
+
+Dr. Lee received his Ph.D. from the Graduate Institute of Biochemistry and
+Molecular Biology at National Taiwan University. Prior to joining Taipei
+Medical University, he conducted postdoctoral research at Johns Hopkins
+School of Medicine, focusing on prostate cancer biology and therapy resistance.
+
+His research integrates cancer metabolism, lipid biology, and transcriptional
+remodeling to investigate mechanisms underlying prostate cancer progression
+and treatment response.
+
+**Research Interests**
+- Prostate cancer biology and therapy resistance  
+- Cancer metabolism and lipid signaling  
+- Transcriptional and epigenetic regulation  
+
+**Contact**  
+Email: bryancflee@tmu.edu.tw
