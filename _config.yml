@@ -1,0 +1,7 @@
+theme: minima
+title: CRE Lab
+description: Cellular Remodeling and Epigenetics Laboratory
+
+header_pages:
+  - index.md
+  - people.md
