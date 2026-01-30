@@ -2,7 +2,9 @@
 
 **Cellular Remodeling and Epigenetics Laboratory**
 
-Welcome to the CRE Lab website.
+The CRE Lab focuses on understanding how cellular remodeling
+and epigenetic regulation contribute to prostate cancer progression
+and therapy resistance.
 
 ## Research Interests
 - Prostate cancer biology
@@ -17,4 +19,4 @@ Welcome to the CRE Lab website.
 ## Contact
 Department of XXX  
 University of XXX  
-Email: xxx@xxx.edu
+Email: tmucrelab@gmail.com
